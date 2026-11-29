@@ -379,6 +379,23 @@ na_tokens_parse_for_display( const NATokens *tokens, const gchar *string, gboole
 }
 
 /*
+ * na_tokens_parse_for_command:
+ * @tokens: a #NATokens object.
+ * @string: the input string, may or may not contain tokens.
+ *
+ * Expands the parameters in the given string, shell-quoting filenames,
+ * so that the result may be executed as a command line.
+ *
+ * Returns: a copy of @string with tokens expanded, as a newly
+ * allocated string which should be g_free() by the caller.
+ */
+gchar *
+na_tokens_parse_for_command( const NATokens *tokens, const gchar *string )
+{
+	return( parse_singular( tokens, string, 0, FALSE, TRUE ));
+}
+
+/*
  * na_tokens_execute_action:
  * @tokens: a #NATokens object.
  * @profile: the #NAObjectProfile to be executed.

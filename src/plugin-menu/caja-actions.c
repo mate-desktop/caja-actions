@@ -728,8 +728,10 @@ expand_tokens_context( NAIContext *context, NATokens *tokens )
 	g_free( old );
 	g_free( new );
 
+	/* ShowIfTrue is a command line: quote filenames as for Exec
+	 */
 	old = na_object_get_show_if_true( context );
-	new = na_tokens_parse_for_display( tokens, old, FALSE );
+	new = na_tokens_parse_for_command( tokens, old );
 	na_object_set_show_if_true( context, new );
 	g_free( old );
 	g_free( new );
