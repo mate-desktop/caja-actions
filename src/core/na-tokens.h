@@ -114,6 +114,7 @@ NATokens *na_tokens_new_for_example     ( void );
 NATokens *na_tokens_new_from_selection  ( GList *selection );
 
 gchar    *na_tokens_parse_for_display   ( const NATokens *tokens, const gchar *string, gboolean utf8 );
+gchar    *na_tokens_parse_for_command   ( const NATokens *tokens, const gchar *string );
 void      na_tokens_execute_action      ( const NATokens *tokens, const NAObjectProfile *profile );
 
 gchar    *na_tokens_command_for_terminal( const gchar *pattern, const gchar *command );
