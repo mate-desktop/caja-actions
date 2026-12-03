@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "POT-Creation-Date: 2022-10-29 15:29+0200\n"
-"PO-Revision-Date: 2026-07-05 12:18+0000\n"
+"PO-Revision-Date: 2026-12-03 13:18+0000\n"
 "Last-Translator: ButterflyOfFire "
 "<butterflyoffire@users.noreply.translate.fedoraproject.org>\n"
 "Language-Team: Kabyle <https://translate.fedoraproject.org/projects/mate-"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Weblate 2026.7.1.dev0\n"
+"X-Generator: Weblate 2026.12\n"
 
 #. (itstool) path: appendix/title
 #: C/appendix-gnu-fdl-1.3.xml:2
@@ -826,7 +826,7 @@ msgstr ""
 #. (itstool) path: copyright/holder
 #: C/articleinfo.xml:15
 msgid "Wolfgang Ulbrich"
-msgstr ""
+msgstr "Wolfgang Ulbrich"
 
 #. (itstool) path: para/productname
 #: C/articleinfo.xml:19 C/cact-bugs.xml:8 C/cact-conditions.xml:14
@@ -3852,7 +3852,7 @@ msgstr ""
 #. (itstool) path: varlistentry/term
 #: C/cact-starting.xml:14
 msgid "Command line"
-msgstr ""
+msgstr "Izirig n inezḍayen"
 
 #. (itstool) path: listitem/para
 #: C/cact-starting.xml:16
@@ -4879,7 +4879,7 @@ msgstr ""
 #. (itstool) path: sect1/title
 #: C/index.docbook:143
 msgid "Getting Started"
-msgstr ""
+msgstr "Akken ad nebdu"
 
 #. (itstool) path: sect1/title
 #: C/index.docbook:152
