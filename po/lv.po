@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: caja-actions 1.26.0\n"
 "Report-Msgid-Bugs-To: https://github.com/mate-desktop/caja-actions/issues\n"
 "POT-Creation-Date: 2022-10-29 15:29+0200\n"
-"PO-Revision-Date: 2026-11-26 13:18+0000\n"
+"PO-Revision-Date: 2026-11-30 08:57+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/mate-"
 "desktop/applications/caja-actions/lv/>\n"
@@ -141,7 +141,7 @@ msgstr "Novecojušas sistēmas"
 
 #: src/core/na-icontext-factory.c:51
 msgid "List of patterns to be matched against the selected file(s)/folder(s)"
-msgstr "Šablonu saraksts, ar ko salīdzināt atlasītos failus/mapes"
+msgstr "Šablonu saraksts, ar ko salīdzināt atlasītās datnes/mapes"
 
 #. Translators: wildcard characters '*' and '?' should be considered as
 #. literals,
@@ -153,8 +153,8 @@ msgid ""
 "Defaults to '*'."
 msgstr ""
 "Virkņu saraksts ar aizstājējzīmēm '*' vai '?', ar ko salīdzināt atlasīto "
-"failu/mapju nosaukumus. Lai darbība vai izvēlne varētu tikt rādīta, katram "
-"atlasītajam vienumam jāatbilst vismaz vienam no faila nosaukuma šabloniem.\n"
+"datni/mapju nosaukumus. Lai darbība vai izvēlne varētu tikt rādīta, katram "
+"atlasītajam vienumam jāatbilst vismaz vienam no datnes nosaukuma šabloniem.\n"
 "Tas, protams, attiecas tikai uz gadījumu, kad ir atlase.\n"
 "Noklusējums: '*'."
 
@@ -167,7 +167,7 @@ msgid ""
 " include wildcards (* or ?). You must set one option for each pattern you "
 "need"
 msgstr ""
-"Šablons, ar ko salīdzināt atlasīto failu/mapju bāzes nosaukumus. Var saturēt "
+"Šablons, ar ko salīdzināt atlasīto datni/mapju bāzes nosaukumus. Var saturēt "
 "aizstājējzīmes (* vai ?). Katram vajadzīgajam šablonam jānorāda sava opcija"
 
 #. Translators: the "<EXPR>" is just an abbreviation for "an expression",
@@ -191,8 +191,8 @@ msgid ""
 "This obviously only applies when there is a selection.\n"
 "Defaults to 'true'."
 msgstr ""
-"Jāiestata 'true', ja failu nosaukumu šabloni ir reģistrjutīgi, citādi — "
-"'false'. Piemēram, ja faila nosaukums jāsalīdzina, ņemot vērā reģistru, "
+"Jāiestata 'true', ja datņu nosaukumu šabloni ir reģistrjutīgi, citādi — "
+"'false'. Piemēram, ja datnes nosaukums jāsalīdzina, ņemot vērā reģistru, "
 "iestatiet šo atslēgu uz 'true'. Ja vēlaties, lai, piemēram, '*.jpg' atbilstu "
 "arī 'photo.JPG', iestatiet 'false'.\n"
 "Tas, protams, attiecas tikai uz gadījumu, kad ir atlase.\n"
@@ -202,7 +202,7 @@ msgstr ""
 msgid ""
 "List of patterns to be matched against the mimetypes of the selected "
 "file(s)/folder(s)"
-msgstr "Šablonu saraksts, ar ko salīdzināt atlasīto failu/mapju MIME tipus"
+msgstr "Šablonu saraksts, ar ko salīdzināt atlasīto datni/mapju MIME tipus"
 
 #. Translators: wildcard character '*' is taken literally, and should not be
 #. translated
@@ -212,7 +212,7 @@ msgid ""
 "This obviously only applies when there is a selection.\n"
 "Defaults to '*/*'."
 msgstr ""
-"Virkņu saraksts ar aizstājējzīmi '*', ar ko salīdzināt atlasīto failu/mapju "
+"Virkņu saraksts ar aizstājējzīmi '*', ar ko salīdzināt atlasīto datni/mapju "
 "MIME tipus. Lai darbība parādītos, katram atlasītajam vienumam jāatbilst "
 "vismaz vienam no MIME tipu šabloniem.\n"
 "Tas, protams, attiecas tikai uz gadījumu, kad ir atlase.\n"
@@ -226,13 +226,13 @@ msgid ""
 " include the asterisk wildcard '*'. You must set one option for each pattern"
 " you need"
 msgstr ""
-"Šablons, ar ko salīdzināt atlasīto failu/mapju MIME tipus. Var saturēt "
+"Šablons, ar ko salīdzināt atlasīto datni/mapju MIME tipus. Var saturēt "
 "aizstājējzīmi zvaigznīti '*'. Katram vajadzīgajam šablonam jānorāda sava "
 "opcija"
 
 #: src/core/na-icontext-factory.c:179
 msgid "Whether the profile applies to files (deprecated option, see mimetype)"
-msgstr "Vai profils attiecas uz failiem (novecojusi opcija, skatiet MIME tipu)"
+msgstr "Vai profils attiecas uz datnēm (novecojusi opcija, skatiet MIME tipu)"
 
 #. Translators: 'true' and 'false' values are taken literally, and should not
 #. be translated
@@ -247,11 +247,11 @@ msgid ""
 "This obviously only applies when there is a selection.\n"
 "Defaults to 'true'."
 msgstr ""
-"Iestatiet 'true', ja atlasē var būt faili, citādi — 'false'.\n"
+"Iestatiet 'true', ja atlasē var būt datnes, citādi — 'false'.\n"
 "Šis iestatījums ir saistīts ar iestatījumu 'isdir'. Derīgās kombinācijas:\n"
-"isfile='true' un isdir='false': atlasē var būt tikai faili\n"
+"isfile='true' un isdir='false': atlasē var būt tikai datnes\n"
 "isfile='false' un isdir='true': atlasē var būt tikai mapes\n"
-"isfile='true' un isdir='true': atlasē var būt gan faili, gan mapes\n"
+"isfile='true' un isdir='true': atlasē var būt gan datnes, gan mapes\n"
 "isfile='false' un isdir='false': nederīga kombinācija (jūsu konfigurācija "
 "nekad netiks parādīta).\n"
 "Tas, protams, attiecas tikai uz gadījumu, kad ir atlase.\n"
@@ -277,9 +277,9 @@ msgid ""
 msgstr ""
 "Iestatiet 'true', ja atlasē var būt mapes, citādi — 'false'.\n"
 "Šis iestatījums ir saistīts ar iestatījumu 'isfile'. Derīgās kombinācijas:\n"
-"isfile='true' un isdir='false': atlasē var būt tikai faili\n"
+"isfile='true' un isdir='false': atlasē var būt tikai datnes\n"
 "isfile='false' un isdir='true': atlasē var būt tikai mapes\n"
-"isfile='true' un isdir='true': atlasē var būt gan faili, gan mapes\n"
+"isfile='true' un isdir='true': atlasē var būt gan datnes, gan mapes\n"
 "isfile='false' un isdir='false': nederīga kombinācija (jūsu konfigurācija "
 "nekad netiks parādīta).\n"
 "Tas, protams, attiecas tikai uz gadījumu, kad ir atlase.\n"
@@ -300,15 +300,15 @@ msgid ""
 "This obviously only applies when there is a selection.\n"
 "Defaults to 'false'."
 msgstr ""
-"Ja jāatlasa vairāk nekā viens fails vai mape, iestatiet šo atslēgu uz "
-"'true'. Ja vajag tikai vienu failu vai mapi, iestatiet 'false'.\n"
+"Ja jāatlasa vairāk nekā viena datne vai mape, iestatiet šo atslēgu uz "
+"'true'. Ja vajag tikai vienu datni vai mapi, iestatiet 'false'.\n"
 "Tas, protams, attiecas tikai uz gadījumu, kad ir atlase.\n"
 "Noklusējums: 'false'."
 
 #: src/core/na-icontext-factory.c:270
 msgid ""
 "List of schemes to be matched against those of selected file(s)/folder(s)"
-msgstr "Shēmu saraksts, ar ko salīdzināt atlasīto failu/mapju shēmas"
+msgstr "Shēmu saraksts, ar ko salīdzināt atlasīto datni/mapju shēmas"
 
 #. Translators: schemes (sftp, ssh, ftp, file, etc.) are standard keywords
 #. which define
@@ -330,18 +330,18 @@ msgid ""
 "Defaults to 'file'."
 msgstr ""
 "Nosaka derīgo shēmu sarakstu, ar ko salīdzināt atlasītos vienumus. Shēma ir "
-"protokols, ar kuru piekļūst failiem. Jāizmanto atslēgvārds, ko failu "
+"protokols, ar kuru piekļūst datnēm. Jāizmanto atslēgvārds, ko datņu "
 "pārvaldnieks lieto URI.\n"
 "Derīgu URI piemēri:\n"
 "- file:///tmp/foo.txt\n"
 "- sftp:///root@test.example.net/tmp/foo.txt\n"
 "Biežāk lietotās shēmas:\n"
-"'file': lokāli faili\n"
-"'sftp': faili, kuriem piekļūst caur SSH\n"
-"'ftp': faili, kuriem piekļūst caur FTP\n"
-"'smb': faili, kuriem piekļūst caur Samba (Windows koplietojums)\n"
-"'dav': faili, kuriem piekļūst caur WebDAV.\n"
-"Šeit var izmantot visas shēmas, ko lieto jūsu iecienītais failu "
+"'file': lokālas datnes\n"
+"'sftp': datnes, kuriem piekļūst caur SSH\n"
+"'ftp': datnes, kuriem piekļūst caur FTP\n"
+"'smb': datnes, kuriem piekļūst caur Samba (Windows koplietojums)\n"
+"'dav': datnes, kuriem piekļūst caur WebDAV.\n"
+"Šeit var izmantot visas shēmas, ko lieto jūsu iecienītais datņu "
 "pārvaldnieks.\n"
 "Tas, protams, attiecas tikai uz gadījumu, kad ir atlase vai kad mērķis ir "
 "īpašā shēma 'x-caja-desktop'.\n"
@@ -352,7 +352,7 @@ msgid ""
 "A valid GIO scheme where the selected file(s)/folder(s) should be located. "
 "You must set one option for each scheme you need"
 msgstr ""
-"Derīga GIO shēma, kurā jāatrodas atlasītajiem failiem/mapēm. Katrai "
+"Derīga GIO shēma, kurā jāatrodas atlasītajām datnēm/mapēm. Katrai "
 "vajadzīgajai shēmai jānorāda sava opcija"
 
 #. Translators: "<STRING>" is just an abbreviation for "a string", so is
@@ -466,14 +466,14 @@ msgid ""
 "Parameters may appear in 'TryExec' value, and will be substituted at runtime.\n"
 "Defaults to successful."
 msgstr ""
-"Ievērojiet: ja tas norādīts, tiek pārbaudīts tikai tas, vai norādītais fails "
-"eksistē un ir izpildāms.\n"
+"Ievērojiet: ja tas norādīts, tiek pārbaudīts tikai tas, vai norādītā datne "
+"eksistē un ir izpildāma.\n"
 "Vērtībā 'TryExec' var būt parametri, kas tiek aizstāti izpildes laikā.\n"
 "Noklusējums: veiksmīgs."
 
 #: src/core/na-icontext-factory.c:431
 msgid "the path to a file whose executability is to be checked"
-msgstr "faila ceļš, kura izpildāmība jāpārbauda"
+msgstr "datnes ceļš, kura izpildāmība jāpārbauda"
 
 #: src/core/na-icontext-factory.c:439
 msgid "Show if registered"
@@ -549,7 +549,7 @@ msgstr ""
 
 #: src/core/na-icontext-factory.c:511
 msgid "The name of a binary which must be running"
-msgstr "Izpildāmā faila nosaukums, kam jādarbojas"
+msgstr "Izpildāmās datnes nosaukums, kam jādarbojas"
 
 #: src/core/na-icontext-factory.c:518
 msgid "Capabilities"
@@ -636,7 +636,7 @@ msgid ""
 "The existing item will not be modified."
 msgstr ""
 "Tā bija iepriekšējā uzvedība.\n"
-"Atlasītais fails lapā „Kopsavilkums” tiks atzīmēts kā \"NAV KĀRTĪBĀ\".\n"
+"Atlasītā datne lapā „Kopsavilkums” tiks atzīmēts kā \"NAV KĀRTĪBĀ\".\n"
 "Esošais vienums netiks mainīts."
 
 #: src/core/na-importer.c:66
@@ -648,7 +648,7 @@ msgid ""
 "The selected file will be imported with a slightly modified label indicating the renumbering.\n"
 "The existing item will not be modified."
 msgstr ""
-"Atlasītais fails tiks importēts ar nedaudz mainītu etiķeti, kas norāda uz "
+"Atlasītā datne tiks importēta ar nedaudz mainītu etiķeti, kas norāda uz "
 "pārnumurēšanu.\n"
 "Esošais vienums netiks mainīts."
 
@@ -661,7 +661,7 @@ msgid ""
 "The item found in the selected file will silently override the current one which has the same identifier.\n"
 "Be warned: this mode may be dangerous. You will not be prompted another time."
 msgstr ""
-"Atlasītajā failā atrastais vienums bez brīdinājuma pārrakstīs pašreizējo "
+"Atlasītajā datnē atrastais vienums bez brīdinājuma pārrakstīs pašreizējo "
 "vienumu ar tādu pašu identifikatoru.\n"
 "Uzmanību: šis režīms var būt bīstams. Jums vairs nevaicās."
 
@@ -673,7 +673,7 @@ msgstr "Jums vaicās katru reizi, kad importētais ID jau eksistē."
 #: src/core/na-importer.c:101
 #, c-format
 msgid "%s is not loadable (empty or too big or not a regular file)"
-msgstr "%s nevar ielādēt (tukšs, pārāk liels vai nav parasts fails)"
+msgstr "%s nevar ielādēt (tukša, pārāk liela vai nav parasta datne)"
 
 #: src/core/na-importer-ask.c:270
 #, c-format
@@ -817,7 +817,7 @@ msgid ""
 "Note that menus are always potential candidate to the display in selection context menus provided that they contain at least one action.\n"
 "Defaults to TRUE."
 msgstr ""
-"Vai darbība paredzēta failu pārvaldnieka atlases konteksta izvēlnēm.\n"
+"Vai darbība paredzēta datņu pārvaldnieka atlases konteksta izvēlnēm.\n"
 "Tā bija iepriekšējā uzvedība.\n"
 "Ievērojiet, ka izvēlnes vienmēr var tikt rādītas atlases konteksta izvēlnēs, "
 "ja tajās ir vismaz viena darbība.\n"
@@ -837,7 +837,7 @@ msgid ""
 "Note that menus are always potential candidate to the display in selection context menus provided that they contain at least one action.\n"
 "Defaults to FALSE"
 msgstr ""
-"Vai darbība paredzēta failu pārvaldnieka konteksta izvēlnēm, kad nav "
+"Vai darbība paredzēta datņu pārvaldnieka konteksta izvēlnēm, kad nav "
 "atlases, tātad attiecas uz pašreizējo atrašanās vietu.\n"
 "Ievērojiet, ka izvēlnes vienmēr var tikt rādītas atlases konteksta izvēlnēs, "
 "ja tajās ir vismaz viena darbība.\n"
@@ -858,7 +858,7 @@ msgid ""
 "Note that menus are never displayed in the toolbar.\n"
 "Defaults to FALSE."
 msgstr ""
-"Vai darbība var tikt rādīta failu pārvaldnieka rīkjoslā.\n"
+"Vai darbība var tikt rādīta datņu pārvaldnieka rīkjoslā.\n"
 "Tas attiecas tikai uz pašreizējo atrašanās vietu.\n"
 "Ievērojiet, ka izvēlnes rīkjoslā nekad netiek rādītas.\n"
 "Noklusējums: FALSE."
@@ -877,7 +877,7 @@ msgid ""
 "Note that actual display may depend of your own Desktop Environment preferences.\n"
 "Defaults to label of the context menu when not set or empty."
 msgstr ""
-"Etiķete, kas tiek rādīta blakus ikonai failu pārvaldnieka rīkjoslā.\n"
+"Etiķete, kas tiek rādīta blakus ikonai datņu pārvaldnieka rīkjoslā.\n"
 "Ievērojiet, ka faktiskais attēlojums var būt atkarīgs no jūsu darbvirsmas "
 "vides iestatījumiem.\n"
 "Ja nav iestatīta vai ir tukša, tiek izmantota konteksta izvēlnes etiķete."
@@ -913,7 +913,7 @@ msgid ""
 "The label of the menu item that will appear in the file manager context menu when the selection matches the appearance condition settings.\n"
 "It is also used as a default for the toolbar label of an action."
 msgstr ""
-"Izvēlnes vienuma etiķete, kas parādīsies failu pārvaldnieka konteksta "
+"Izvēlnes vienuma etiķete, kas parādīsies datņu pārvaldnieka konteksta "
 "izvēlnē, kad atlase atbilst parādīšanās nosacījumu iestatījumiem.\n"
 "Tā tiek izmantota arī kā darbības rīkjoslas etiķetes noklusējums."
 
@@ -931,8 +931,8 @@ msgid ""
 "when the user points to the file manager context menu item with his/her "
 "mouse."
 msgstr ""
-"Izvēlnes vienuma paskaidre, kas parādīsies failu pārvaldnieka statusa joslā, "
-"kad lietotājs ar peli norāda uz failu pārvaldnieka konteksta izvēlnes "
+"Izvēlnes vienuma paskaidre, kas parādīsies datņu pārvaldnieka statusa joslā, "
+"kad lietotājs ar peli norāda uz datņu pārvaldnieka konteksta izvēlnes "
 "vienumu."
 
 #: src/core/na-object-item-factory.c:142
@@ -944,7 +944,7 @@ msgid ""
 "The icon of the menu item that will appear next to the label in the file manager context menu when the selection matches the appearance conditions settings.\n"
 "May be the localized name of a themed icon, or a full path to any appropriate image."
 msgstr ""
-"Izvēlnes vienuma ikona, kas parādīsies blakus etiķetei failu pārvaldnieka "
+"Izvēlnes vienuma ikona, kas parādīsies blakus etiķetei datņu pārvaldnieka "
 "konteksta izvēlnē, kad atlase atbilst parādīšanās nosacījumu iestatījumiem.\n"
 "Var būt motīva ikonas lokalizētais nosaukums vai pilns ceļš uz jebkuru "
 "piemērotu attēlu."
@@ -967,7 +967,7 @@ msgstr ""
 
 #: src/core/na-object-item-factory.c:214
 msgid "Suggested shortcut"
-msgstr "Ieteiktais īsinājumtaustiņš"
+msgstr "Ieteicamā saīsne"
 
 #: src/core/na-object-item-factory.c:215
 msgid ""
@@ -976,10 +976,10 @@ msgid ""
 "The format may look like \"<Control>a\" or \"<Shift><Alt>F1\".\n"
 "Defaults to empty."
 msgstr ""
-"Darbībai vai izvēlnei ieteiktais īsinājumtaustiņš.\n"
-"Ievērojiet, ka tas var būt tikai ieteikums, jo īsinājumtaustiņš var jau būt "
-"rezervēts citam nolūkam. Realizācijai nevajadzētu pārrakstīt jau esošu "
-"īsinājumtaustiņu, lai definētu šo.\n"
+"Darbībai vai izvēlnei ieteiktā saīsne.\n"
+"Ievērojiet, ka tas var būt tikai ieteikums, jo saīsne var jau būt rezervēta "
+"citam nolūkam. Realizācijai nevajadzētu pārrakstīt jau esošu saīsni, lai "
+"definētu šo.\n"
 "Formāts var būt, piemēram, \"<Control>a\" vai \"<Shift><Alt>F1\".\n"
 "Noklusējums: tukšs."
 
@@ -1006,7 +1006,7 @@ msgid ""
 "If the or the menu action is disabled, it will never appear in the file manager context menu.\n"
 "Defaults to TRUE."
 msgstr ""
-"Ja darbība vai izvēlne ir atspējota, tā nekad neparādīsies failu "
+"Ja darbība vai izvēlne ir atspējota, tā nekad neparādīsies datņu "
 "pārvaldnieka konteksta izvēlnē.\n"
 "Noklusējums: TRUE."
 
@@ -1056,7 +1056,7 @@ msgid ""
 "The path of the command to be executed when the user select the menu item in"
 " the file manager context menu or in the toolbar."
 msgstr ""
-"Ceļš uz komandu, kas tiks izpildīta, kad lietotājs failu pārvaldnieka "
+"Ceļš uz komandu, kas tiks izpildīta, kad lietotājs datņu pārvaldnieka "
 "konteksta izvēlnē vai rīkjoslā izvēlēsies izvēlnes vienumu."
 
 #: src/core/na-object-profile-factory.c:127
@@ -1103,16 +1103,16 @@ msgid ""
 "  %X: space-separated list of the extensions of the selected file(s)/folder(s)\n"
 "  %%: a percent sign."
 msgstr ""
-"Komandas parametri, kas tiks izpildīti, kad lietotājs failu pārvaldnieka "
+"Komandas parametri, kas tiks izpildīti, kad lietotājs datņu pārvaldnieka "
 "konteksta izvēlnē vai rīkjoslā izvēlēsies izvēlnes vienumu.\n"
 "Parametros var būt īpaši marķieri, kurus pirms komandas palaišanas aizstāj "
-"ar failu pārvaldnieka sniegto informāciju:\n"
+"ar datņu pārvaldnieka sniegto informāciju:\n"
 "- līdz versijai 2.0:\n"
-"  %d: atlasītā(-o) faila(-u) bāzes mape\n"
-"  %f: atlasītā faila nosaukums vai pirmā nosaukums, ja atlasīti vairāki\n"
+"  %d: atlasītā(-o) datnes(-u) bāzes mape\n"
+"  %f: atlasītās datnes nosaukums vai pirmā nosaukums, ja atlasīti vairāki\n"
 "  %h: URI resursdatora nosaukums\n"
-"  %m: ar atstarpēm atdalīts atlasīto failu/mapju bāzes nosaukumu saraksts\n"
-"  %M: ar atstarpēm atdalīts atlasīto failu/mapju saraksts ar pilniem ceļiem\n"
+"  %m: ar atstarpēm atdalīts atlasīto datni/mapju bāzes nosaukumu saraksts\n"
+"  %M: ar atstarpēm atdalīts atlasīto datni/mapju saraksts ar pilniem ceļiem\n"
 "  %p: pirmā URI porta numurs\n"
 "  %R: ar atstarpēm atdalīts atlasīto URI saraksts\n"
 "  %s: URI shēma\n"
@@ -1121,31 +1121,31 @@ msgstr ""
 "  %%: procentu zīme.\n"
 "- sākot ar versiju 3:\n"
 "  %b: (pirmais) bāzes nosaukums\n"
-"  %B: ar atstarpēm atdalīts atlasīto failu/mapju bāzes nosaukumu saraksts\n"
-"  %c: atlasīto failu/mapju skaits\n"
+"  %B: ar atstarpēm atdalīts atlasīto datni/mapju bāzes nosaukumu saraksts\n"
+"  %c: atlasīto datni/mapju skaits\n"
 "  %d: (pirmā) bāzes mape\n"
-"  %D: ar atstarpēm atdalīts atlasīto failu/mapju bāzes mapju saraksts\n"
-"  %f: (pirmais) faila nosaukums\n"
-"  %F: ar atstarpēm atdalīts atlasīto failu/mapju nosaukumu saraksts\n"
+"  %D: ar atstarpēm atdalīts atlasīto datni/mapju bāzes mapju saraksts\n"
+"  %f: (pirmais) datnes nosaukums\n"
+"  %F: ar atstarpēm atdalīts atlasīto datni/mapju nosaukumu saraksts\n"
 "  %h: (pirmā) URI resursdatora nosaukums\n"
 "  %m: (pirmais) MIME tips\n"
-"  %M: ar atstarpēm atdalīts atlasīto failu/mapju MIME tipu saraksts\n"
+"  %M: ar atstarpēm atdalīts atlasīto datni/mapju MIME tipu saraksts\n"
 "  %n: (pirmā) URI lietotājvārds\n"
 "  %o: tukšais operators, kas liek izpildīt vienskaitļa formā (kopš 3.0.2)\n"
 "  %O: tukšais operators, kas liek izpildīt daudzskaitļa formā (kopš 3.0.2)\n"
 "  %p: (pirmā) URI porta numurs\n"
 "  %s: (pirmā) URI shēma\n"
 "  %u: (pirmais) URI\n"
-"  %U: ar atstarpēm atdalīts atlasīto failu/mapju URI saraksts\n"
+"  %U: ar atstarpēm atdalīts atlasīto datni/mapju URI saraksts\n"
 "  %w: (pirmais) bāzes nosaukums bez paplašinājuma\n"
 "  %W: ar atstarpēm atdalīts bāzes nosaukumu bez paplašinājumiem saraksts\n"
 "  %x: (pirmais) paplašinājums\n"
-"  %X: ar atstarpēm atdalīts atlasīto failu/mapju paplašinājumu saraksts\n"
+"  %X: ar atstarpēm atdalīts atlasīto datni/mapju paplašinājumu saraksts\n"
 "  %%: procentu zīme."
 
 #: src/core/na-object-profile-factory.c:188
 msgid "Working directory"
-msgstr "Darba mapa"
+msgstr "Darba mape"
 
 #: src/core/na-object-profile-factory.c:189
 #, c-format
@@ -1176,7 +1176,7 @@ msgstr ""
 "Var izvēlēties kādu no šīm vērtībām:\n"
 "- Normal: palaiž kā standarta grafisko lietotāja saskarni\n"
 "- Terminal: palaiž grafiskās vides vēlamo termināli un izpilda komandu tajā\n"
-"- Embedded: izmanto īpašu failu pārvaldnieka iespēju palaist termināli tā "
+"- Embedded: izmanto īpašu datņu pārvaldnieka iespēju palaist termināli tā "
 "iekšienē; pieņemama rezerves vērtība ir Terminal\n"
 "- DisplayOutput: palaisto termināli komandas beigās var aizvērt, bet "
 "standarta plūsmas (stdout, stderr) jāsavāc un jāparāda; pieņemama rezerves "
@@ -1230,11 +1230,11 @@ msgstr "Kļūda, vaicājot informāciju par URI %s: %s"
 
 #: src/core/na-tokens.c:249
 msgid "file:///path/to/file1.mid"
-msgstr "file:///ceļš/uz/fails1.mid"
+msgstr "file:///ceļš/uz/datne1.mid"
 
 #: src/core/na-tokens.c:250
 msgid "file:///path/to/file2.jpeg"
-msgstr "file:///ceļš/uz/fails2.jpeg"
+msgstr "file:///ceļš/uz/datne2.jpeg"
 
 #: src/core/na-tokens.c:251
 msgid "audio/x-midi"
@@ -1274,7 +1274,7 @@ msgstr "Caja-Actions darbvirsmas I/O nodrošinātājs"
 
 #: src/io-desktop/cadp-formats.c:55
 msgid "Export as a ._desktop file"
-msgstr "Eksportēt kā ._desktop failu"
+msgstr "Eksportēt kā ._desktop datni"
 
 #: src/io-desktop/cadp-formats.c:56
 msgid ""
@@ -1290,10 +1290,10 @@ msgstr ""
 "Tas ļauj viegli koplietot jūsu darbības ar visu pasauli, arī ar citu "
 "darbvirsmas vižu lietotājiem, ja vien viņu lietotne realizē DES-EMA "
 "specifikāciju, kas apraksta šo formātu.\n"
-"Eksportēto .desktop failu vēlāk var importēt:\n"
+"Eksportēto .desktop datni vēlāk var importēt:\n"
 "- ar Caja-Actions konfigurēšanas rīka importēšanas palīgu,\n"
 "- ievelkot to Caja-Actions konfigurēšanas rīkā,\n"
-"- vai nokopējot to direktorijā XDG_DATA_DIRS/file-manager/actions."
+"- vai nokopējot to mapē XDG_DATA_DIRS/file-manager/actions."
 
 #: src/io-desktop/cadp-reader.c:64
 msgid "The Desktop I/O Provider is not able to handle the URI"
@@ -1417,11 +1417,11 @@ msgstr "Lietotne nav unikāla"
 
 #: src/cact/base-window.c:204
 msgid "XML UI filename"
-msgstr "XML UI faila nosaukums"
+msgstr "XML UI datnes nosaukums"
 
 #: src/cact/base-window.c:205
 msgid "The filename which contains the XML UI definition"
-msgstr "Faila nosaukums, kurā ir XML UI definīcija"
+msgstr "Datnes nosaukums, kurā ir XML UI definīcija"
 
 #: src/cact/base-window.c:212
 msgid "Has its own GtkBuilder"
@@ -1486,17 +1486,17 @@ msgstr "Neizdevās ielādēt %s dialoglodziņa definīciju."
 
 #: src/cact/egg-desktop-file.c:165
 msgid "File is not a valid .desktop file"
-msgstr "Fails nav derīgs .desktop fails"
+msgstr "Datne nav derīga .desktop datne"
 
 #: src/cact/egg-desktop-file.c:188
 #, c-format
 msgid "Unrecognized desktop file Version '%s'"
-msgstr "Neatpazīta darbvirsmas faila versija '%s'"
+msgstr "Neatpazītas darbvirsmas datnes versija '%s'"
 
 #: src/cact/egg-desktop-file.c:957
 #, c-format
 msgid "Starting %s"
-msgstr "Palaiž %s"
+msgstr "Startē %s"
 
 #: src/cact/egg-desktop-file.c:1098
 msgid "Application does not accept documents on command line"
@@ -1513,7 +1513,7 @@ msgstr "Nevar nodot dokumentu URI darbvirsmas ierakstam 'Type=Link'"
 
 #: src/cact/egg-desktop-file.c:1385
 msgid "Not a launchable item"
-msgstr "Šo vienumu nevar palaist"
+msgstr "Nav palaižams vienums"
 
 #: src/cact/egg-sm-client.c:235
 msgid "Disable connection to session manager"
@@ -1521,11 +1521,11 @@ msgstr "Atspējot savienojumu ar sesiju pārvaldnieku"
 
 #: src/cact/egg-sm-client.c:238
 msgid "Specify file containing saved configuration"
-msgstr "Norādīt failu, kas satur saglabāto konfigurāciju"
+msgstr "Norādīt datni ar saglabāto konfigurāciju"
 
 #: src/cact/egg-sm-client.c:238
 msgid "FILE"
-msgstr "FAILS"
+msgstr "DATNE"
 
 #: src/cact/egg-sm-client.c:241
 msgid "Specify session management ID"
@@ -1715,7 +1715,7 @@ msgstr "Šis palīgs jums palīdzēs importēt vienumus — darbības vai izvēl
 
 #: src/cact/cact-assistant-import.ui:55
 msgid "Selecting files to import"
-msgstr "Importējamo failu atlase"
+msgstr "Importējamo datņu atlase"
 
 #: src/cact/cact-assistant-import.ui:81
 msgid "What should I do when importing an item whose ID already exists ?"
@@ -1727,7 +1727,7 @@ msgstr "Dublikātu pārvaldība"
 
 #: src/cact/cact-assistant-import.ui:163
 msgid "About to import selected files:"
-msgstr "Tiks importēti atlasītie faili:"
+msgstr "Tiks importētas atlasītās datnes:"
 
 #: src/cact/cact-assistant-import.ui:207
 msgid "When importing an item whose ID already exists:"
@@ -1735,7 +1735,7 @@ msgstr "Importējot vienumu, kura ID jau eksistē:"
 
 #: src/cact/cact-assistant-import.ui:294
 msgid "Selected files have been proceeded:"
-msgstr "Atlasītie faili ir apstrādāti:"
+msgstr "Atlasītās datnes ir apstrādātas:"
 
 #: src/cact/cact-assistant-import.ui:321
 msgid "Import is done"
@@ -1750,7 +1750,7 @@ msgstr "Konfigurēt vienumus, ko pievienot Caja konteksta izvēlnēm"
 #: src/cact/cact.desktop.in:13
 msgid "caja;actions;configuration;tool;settings;MATE;filebrowser;"
 msgstr ""
-"caja;darbības;konfigurācija;rīks;iestatījumi;MATE;failu "
+"caja;darbības;konfigurācija;rīks;iestatījumi;MATE;datņu "
 "pārlūks;actions;configuration;tool;settings;filebrowser;"
 
 #. Translators: The action <label> is about to be exported
@@ -1811,7 +1811,7 @@ msgstr "(stingri lielāks par)"
 
 #: src/cact/cact-ienvironment-tab.c:769 src/cact/cact-ienvironment-tab.c:827
 msgid "Choosing an executable"
-msgstr "Izpildāmā faila izvēle"
+msgstr "Izpildāmās datnes izvēle"
 
 #: src/cact/cact-ifolders-tab.c:203
 msgid "Folder filter"
@@ -1821,7 +1821,7 @@ msgstr "Mapju filtrs"
 #. * will be compare to Caja 'current_folder'
 #: src/cact/cact-ifolders-tab.c:263 src/cact/cact-ifolders-tab.c:291
 msgid "Select a folder"
-msgstr "Atlasiet mapi"
+msgstr "Izvēlieties mapi"
 
 #: src/cact/cact-imimetypes-tab.c:203
 msgid "Mimetype filter"
@@ -1900,7 +1900,7 @@ msgid ""
 "One or more actions have been modified in the filesystem.\n"
 "You could keep to work with your current list of actions, or you may want to reload a fresh one."
 msgstr ""
-"Failu sistēmā ir mainīta viena vai vairākas darbības.\n"
+"Datņu sistēmā ir mainīta viena vai vairākas darbības.\n"
 "Varat turpināt darbu ar pašreizējo darbību sarakstu vai ielādēt to no jauna."
 
 #: src/cact/cact-main-window.c:1274
@@ -1963,7 +1963,7 @@ msgstr "jauns-filtrs"
 
 #: src/cact/cact-menubar.c:59 src/cact/cact-menubar.c:170
 msgid "_File"
-msgstr "_Fails"
+msgstr "_Datne"
 
 #: src/cact/cact-menubar.c:60 src/cact/cact-menubar.c:174
 msgid "_Edit"
@@ -2156,7 +2156,7 @@ msgstr "_Importēšanas palīgs..."
 #: src/cact/cact-menubar.c:131
 msgid "Import one or more actions from external files into your configuration"
 msgstr ""
-"Importēt vienu vai vairākas darbības no ārējiem failiem savā konfigurācijā"
+"Importēt vienu vai vairākas darbības no ārējām datnēm savā konfigurācijā"
 
 #: src/cact/cact-menubar.c:133
 msgid "E_xport assistant..."
@@ -2167,7 +2167,7 @@ msgstr "_Eksportēšanas palīgs..."
 #: src/cact/cact-menubar.c:135
 msgid "Export one or more actions from your configuration to external files"
 msgstr ""
-"Eksportēt vienu vai vairākas darbības no savas konfigurācijas ārējos failos"
+"Eksportēt vienu vai vairākas darbības no savas konfigurācijas ārējās datnēs"
 
 #: src/cact/cact-menubar.c:138
 msgid "_Dump the selection"
@@ -2233,7 +2233,7 @@ msgstr "Rādīt informāciju par šo programmu"
 #. File toolbar' item
 #: src/cact/cact-menubar.c:172
 msgid "Display the File toolbar"
-msgstr "Rādīt rīkjoslu „Fails”"
+msgstr "Rādīt rīkjoslu „Datne”"
 
 #. Translators: tooltip displayed in the status bar when selecting the 'View
 #. Edit toolbar' item
@@ -2722,23 +2722,23 @@ msgstr "Atslēgvārds"
 
 #: src/cact/cact-schemes-list.c:283
 msgid "Local files"
-msgstr "Lokāli faili"
+msgstr "Lokālas datnes"
 
 #: src/cact/cact-schemes-list.c:285
 msgid "SSH files"
-msgstr "SSH faili"
+msgstr "SSH datnes"
 
 #: src/cact/cact-schemes-list.c:287
 msgid "Windows files"
-msgstr "Windows faili"
+msgstr "Windows datnes"
 
 #: src/cact/cact-schemes-list.c:289
 msgid "FTP files"
-msgstr "FTP faili"
+msgstr "FTP datnes"
 
 #: src/cact/cact-schemes-list.c:291
 msgid "WebDAV files"
-msgstr "WebDAV faili"
+msgstr "WebDAV datnes"
 
 #. Translators: add a comment when a scheme is already used by current item
 #: src/cact/cact-schemes-list.c:400
@@ -2874,7 +2874,7 @@ msgstr "(pirmā) bāzes mape."
 msgid ""
 "space-separated list of the base directories of the selected "
 "file(s)/folder(s)."
-msgstr "ar atstarpēm atdalīts atlasīto failu/mapju bāzes mapju saraksts."
+msgstr "ar atstarpēm atdalīts atlasīto datni/mapju bāzes mapju saraksts."
 
 #: src/cact/caja-actions-config-tool.ui:220
 msgid "port number of the (first) selected URI."
@@ -2890,7 +2890,7 @@ msgstr "(pirmais) URI."
 
 #: src/cact/caja-actions-config-tool.ui:256
 msgid "space-separated list of the URIs of the selected file(s)/folder(s)."
-msgstr "ar atstarpēm atdalīts atlasīto failu/mapju URI saraksts."
+msgstr "ar atstarpēm atdalīts atlasīto datni/mapju URI saraksts."
 
 #: src/cact/caja-actions-config-tool.ui:268
 msgid "a percent sign."
@@ -2898,12 +2898,12 @@ msgstr "procentu zīme."
 
 #: src/cact/caja-actions-config-tool.ui:280
 msgid "(first) filename."
-msgstr "(pirmais) faila nosaukums."
+msgstr "(pirmais) datnes nosaukums."
 
 #: src/cact/caja-actions-config-tool.ui:292
 msgid ""
 "space-separated list of the filenames of the selected file(s)/folder(s)."
-msgstr "ar atstarpēm atdalīts atlasīto failu/mapju nosaukumu saraksts."
+msgstr "ar atstarpēm atdalīts atlasīto datni/mapju nosaukumu saraksts."
 
 #: src/cact/caja-actions-config-tool.ui:304
 msgid "hostname of the (first) selected URI."
@@ -2928,7 +2928,7 @@ msgstr "(pirmais) paplašinājums."
 #: src/cact/caja-actions-config-tool.ui:364
 msgid ""
 "space-separated list of the extensions of the selected file(s)/folder(s)."
-msgstr "ar atstarpēm atdalīts atlasīto failu/mapju paplašinājumu saraksts."
+msgstr "ar atstarpēm atdalīts atlasīto datni/mapju paplašinājumu saraksts."
 
 #: src/cact/caja-actions-config-tool.ui:376
 msgid "(first) mimetype."
@@ -2937,7 +2937,7 @@ msgstr "(pirmais) MIME tips."
 #: src/cact/caja-actions-config-tool.ui:388
 msgid ""
 "space-separated list of the mimetypes of the selected file(s)/folder(s)."
-msgstr "ar atstarpēm atdalīts atlasīto failu/mapju MIME tipu saraksts."
+msgstr "ar atstarpēm atdalīts atlasīto datni/mapju MIME tipu saraksts."
 
 #: src/cact/caja-actions-config-tool.ui:400
 msgid "no-op operator which forces a singular form of execution."
@@ -2954,7 +2954,7 @@ msgstr "<b>%B</b>:"
 #: src/cact/caja-actions-config-tool.ui:436
 msgid ""
 "space-separated list of the basenames of the selected file(s)/folder(s)."
-msgstr "ar atstarpēm atdalīts atlasīto failu/mapju bāzes nosaukumu saraksts."
+msgstr "ar atstarpēm atdalīts atlasīto datni/mapju bāzes nosaukumu saraksts."
 
 #: src/cact/caja-actions-config-tool.ui:447
 #, c-format
@@ -3074,12 +3074,12 @@ msgid ""
 "When checked, the item will be candidate to be displayed in the file manager"
 " context menu, with a non-empty selection."
 msgstr ""
-"Ja atzīmēts, vienums var tikt rādīts failu pārvaldnieka konteksta izvēlnē, "
+"Ja atzīmēts, vienums var tikt rādīts datņu pārvaldnieka konteksta izvēlnē, "
 "kad atlase nav tukša."
 
 #: src/cact/caja-actions-config-tool.ui:937
 msgid "The label of the item in the file manager context menus."
-msgstr "Vienuma etiķete failu pārvaldnieka konteksta izvēlnēs."
+msgstr "Vienuma etiķete datņu pārvaldnieka konteksta izvēlnēs."
 
 #: src/cact/caja-actions-config-tool.ui:950
 msgid "Display item in _location context menu"
@@ -3090,7 +3090,7 @@ msgid ""
 "When checked, the item will be candidate to be displayed in the file manager context menu when the selection is empty.\n"
 "In this case, the defined conditions will be applied to the current displayed folder."
 msgstr ""
-"Ja atzīmēts, vienums var tikt rādīts failu pārvaldnieka konteksta izvēlnē, "
+"Ja atzīmēts, vienums var tikt rādīts datņu pārvaldnieka konteksta izvēlnē, "
 "kad atlase ir tukša.\n"
 "Šajā gadījumā definētie nosacījumi tiks piemēroti pašlaik rādītajai mapei."
 
@@ -3107,7 +3107,7 @@ msgid ""
 "When checked, the item will be candidate to be displayed in the file manager toolbar.\n"
 "In this case, the defined conditions will be applied to the current folder, and do not depend of the possible current selection."
 msgstr ""
-"Ja atzīmēts, vienums var tikt rādīts failu pārvaldnieka rīkjoslā.\n"
+"Ja atzīmēts, vienums var tikt rādīts datņu pārvaldnieka rīkjoslā.\n"
 "Šajā gadījumā definētie nosacījumi tiks piemēroti pašreizējai mapei un nav "
 "atkarīgi no iespējamās pašreizējās atlases."
 
@@ -3129,7 +3129,7 @@ msgstr "Rīk_joslas etiķete:"
 
 #: src/cact/caja-actions-config-tool.ui:1029
 msgid "The label displayed in the file manager toolbar."
-msgstr "Etiķete, kas tiek rādīta failu pārvaldnieka rīkjoslā."
+msgstr "Etiķete, kas tiek rādīta datņu pārvaldnieka rīkjoslā."
 
 #: src/cact/caja-actions-config-tool.ui:1045
 msgid "Toolti_p :"
@@ -3141,15 +3141,15 @@ msgstr "_Ikona:"
 
 #: src/cact/caja-actions-config-tool.ui:1070
 msgid "The tooltip displayed in the file manager user interface."
-msgstr "Paskaidre, kas tiek rādīta failu pārvaldnieka lietotāja saskarnē."
+msgstr "Paskaidre, kas tiek rādīta datņu pārvaldnieka lietotāja saskarnē."
 
 #: src/cact/caja-actions-config-tool.ui:1084
 msgid "The icon displayed in the file manager user interface."
-msgstr "Ikona, kas tiek rādīta failu pārvaldnieka lietotāja saskarnē."
+msgstr "Ikona, kas tiek rādīta datņu pārvaldnieka lietotāja saskarnē."
 
 #: src/cact/caja-actions-config-tool.ui:1116
 msgid "The name of a themed icon or the filename of an image."
-msgstr "Motīva ikonas nosaukums vai attēla faila nosaukums."
+msgstr "Motīva ikonas nosaukums vai attēla datnes nosaukums."
 
 #: src/cact/caja-actions-config-tool.ui:1129
 #: src/cact/caja-actions-config-tool.ui:1441
@@ -3264,7 +3264,7 @@ msgid ""
 "This option makes use of a special feature of the file manager, which would allow a terminal to be ran inside of it.\n"
 "An acceptable fallback is running in the standard terminal."
 msgstr ""
-"Šī opcija izmanto īpašu failu pārvaldnieka iespēju palaist termināli tā "
+"Šī opcija izmanto īpašu datņu pārvaldnieka iespēju palaist termināli tā "
 "iekšienē.\n"
 "Pieņemama rezerves iespēja ir palaišana standarta terminālī."
 
@@ -3482,8 +3482,8 @@ msgid ""
 "Folders may use '*' or '?' wildcards.\n"
 "Folder filters may be negated to specify for which folders your item must not appear."
 msgstr ""
-"Šajā sarakstā var noteikt, kur (kurās mapēs) jāatrodas pašlaik atlasītajiem "
-"failiem, lai vienums tiktu rādīts Caja konteksta izvēlnē.\n"
+"Šajā sarakstā var noteikt, kur (kurās mapēs) jāatrodas pašlaik atlasītajām "
+"datnēm, lai vienums tiktu rādīts Caja konteksta izvēlnē.\n"
 "Mapēs var izmantot aizstājējzīmes '*' vai '?'.\n"
 "Mapju filtrus var noliegt, lai norādītu, kurām mapēm vienums nedrīkst "
 "parādīties."
@@ -3495,7 +3495,7 @@ msgstr "Noklikšķiniet, lai pievienotu jaunu mapju filtru."
 #: src/cact/caja-actions-config-tool.ui:2333
 msgid "Click to browse the filesystem in order to select a new folder filter."
 msgstr ""
-"Noklikšķiniet, lai pārlūkotu failu sistēmu un atlasītu jaunu mapju filtru."
+"Noklikšķiniet, lai pārlūkotu datņu sistēmu un atlasītu jaunu mapju filtru."
 
 #: src/cact/caja-actions-config-tool.ui:2355
 msgid "Click to remove the current folder filter."
@@ -3510,8 +3510,8 @@ msgid ""
 "This tab lets you determine where (in which folders) the currently selected files must be found in order for the item to be displayed in the Caja context menu.\n"
 "Folder filters may be negated to specify for which folders your item must not appear."
 msgstr ""
-"Šajā cilnē var noteikt, kur (kurās mapēs) jāatrodas pašlaik atlasītajiem "
-"failiem, lai vienums tiktu rādīts Caja konteksta izvēlnē.\n"
+"Šajā cilnē var noteikt, kur (kurās mapēs) jāatrodas pašlaik atlasītajām "
+"datnēm, lai vienums tiktu rādīts Caja konteksta izvēlnē.\n"
 "Mapju filtrus var noliegt, lai norādītu, kurām mapēm vienums nedrīkst "
 "parādīties."
 
@@ -3534,8 +3534,8 @@ msgid ""
 "This list lets you determine which schemes the currently selected files must satisfy in order for the item to be displayed in the Caja context menu.\n"
 "Filters may be negated to specify for which schemes your item must not appear."
 msgstr ""
-"Šajā sarakstā var noteikt, kurām shēmām jāatbilst pašlaik atlasītajiem "
-"failiem, lai vienums tiktu rādīts Caja konteksta izvēlnē.\n"
+"Šajā sarakstā var noteikt, kurām shēmām jāatbilst pašlaik atlasītajām "
+"datnēm, lai vienums tiktu rādīts Caja konteksta izvēlnē.\n"
 "Filtrus var noliegt, lai norādītu, kurām shēmām vienums nedrīkst parādīties."
 
 #: src/cact/caja-actions-config-tool.ui:2514
@@ -3563,7 +3563,7 @@ msgid ""
 "This tab lets you determine which schemes the currently selected files must satisfy in order for the item to be displayed in the Caja context menu.\n"
 "Filters may be negated to specify for which schemes your item must not appear."
 msgstr ""
-"Šajā cilnē var noteikt, kurām shēmām jāatbilst pašlaik atlasītajiem failiem, "
+"Šajā cilnē var noteikt, kurām shēmām jāatbilst pašlaik atlasītajām datnēm, "
 "lai vienums tiktu rādīts Caja konteksta izvēlnē.\n"
 "Filtrus var noliegt, lai norādītu, kurām shēmām vienums nedrīkst parādīties."
 
@@ -3582,8 +3582,8 @@ msgid ""
 "This list lets you determine which capabilities the currently selected files must satisfy in order for the item to be displayed in the Caja context menu.\n"
 "Capabilities may be negated to specify for which capabilities your item must not appear."
 msgstr ""
-"Šajā sarakstā var noteikt, kurām spējām jāatbilst pašlaik atlasītajiem "
-"failiem, lai vienums tiktu rādīts Caja konteksta izvēlnē.\n"
+"Šajā sarakstā var noteikt, kurām spējām jāatbilst pašlaik atlasītajām "
+"datnēm, lai vienums tiktu rādīts Caja konteksta izvēlnē.\n"
 "Spējas var noliegt, lai norādītu, kurām spējām vienums nedrīkst parādīties."
 
 #: src/cact/caja-actions-config-tool.ui:2710
@@ -3603,7 +3603,7 @@ msgid ""
 "This tab lets you determine which capabilities the currently selected files must satisfy in order for the item to be displayed in the Caja context menu.\n"
 "Filters may be negated to specify for which capabilities your item must not appear."
 msgstr ""
-"Šajā cilnē var noteikt, kurām spējām jāatbilst pašlaik atlasītajiem failiem, "
+"Šajā cilnē var noteikt, kurām spējām jāatbilst pašlaik atlasītajām datnēm, "
 "lai vienums tiktu rādīts Caja konteksta izvēlnē.\n"
 "Filtrus var noliegt, lai norādītu, kurām spējām vienums nedrīkst parādīties."
 
@@ -3618,7 +3618,7 @@ msgid ""
 msgstr ""
 "Šis ir papildu nosacījums, kas balstās uz pašreizējās atlases vienumu "
 "skaitu.\n"
-"Ja pašreizējā atlase neatbilst šim nosacījumam, vienums netiks rādīts failu "
+"Ja pašreizējā atlase neatbilst šim nosacījumam, vienums netiks rādīts datņu "
 "pārvaldnieka konteksta izvēlnēs vai rīkjoslā."
 
 #: src/cact/caja-actions-config-tool.ui:2839
@@ -3681,10 +3681,10 @@ msgid ""
 "Note that only the basename of the binary is checked, not its dirname nor its parameters.\n"
 "This may be used for example for testing the presence of a prerequisite daemon."
 msgstr ""
-"Šis ir papildu nosacījums, kas balstās uz darbojoša izpildāmā faila "
+"Šis ir papildu nosacījums, kas balstās uz darbojošas izpildāmās datnes "
 "esamību.\n"
-"Ievērojiet, ka tiek pārbaudīts tikai izpildāmā faila bāzes nosaukums, nevis "
-"tā direktorija vai parametri.\n"
+"Ievērojiet, ka tiek pārbaudīts tikai izpildāmās datnes bāzes nosaukums, "
+"nevis tā mape vai parametri.\n"
 "To var izmantot, piemēram, lai pārbaudītu, vai darbojas priekšnoteikuma "
 "dēmons."
 
@@ -3694,14 +3694,14 @@ msgstr "Pārlū_kot..."
 
 #: src/cact/caja-actions-config-tool.ui:3159
 msgid "Appears if the file is e_xecutable :"
-msgstr "Parādās, ja fails ir _izpildāms:"
+msgstr "Parādās, ja datne ir _izpildāms:"
 
 #: src/cact/caja-actions-config-tool.ui:3171
 msgid ""
 "This is an advanced condition based on the presence of an executable file on the file system.\n"
 "This may be used for example to test for a prerequisite package."
 msgstr ""
-"Šis ir papildu nosacījums, kas balstās uz izpildāma faila esamību failu "
+"Šis ir papildu nosacījums, kas balstās uz izpildāmas datnes esamību datņu "
 "sistēmā.\n"
 "To var izmantot, piemēram, lai pārbaudītu priekšnoteikuma pakotni."
 
@@ -3719,7 +3719,7 @@ msgstr "Parādās, ja komanda izvada \"_true\":"
 
 #: src/cact/caja-actions-config-tool.ui:3228
 msgid "Appears if the _binary is running :"
-msgstr "Parādās, ja darbojas _binārais fails:"
+msgstr "Parādās, ja darbojas _binārā datne:"
 
 #: src/cact/caja-actions-config-tool.ui:3252
 msgid "<b>Execution environment</b>"
@@ -3732,7 +3732,7 @@ msgid ""
 " context menu."
 msgstr ""
 "Šajā cilnē var noteikt dažus papildu nosacījumus, kam jāatbilst pašlaik "
-"atlasītajiem failiem, lai vienums tiktu rādīts failu pārvaldnieka konteksta "
+"atlasītajām datnēm, lai vienums tiktu rādīts datņu pārvaldnieka konteksta "
 "izvēlnē."
 
 #: src/cact/caja-actions-config-tool.ui:3275
@@ -3761,7 +3761,7 @@ msgid ""
 "If unchecked, then the item will never appear in the file manager context menus or toolbar."
 msgstr ""
 "Atzīmējiet rūtiņu, lai iespējotu šo vienumu.\n"
-"Ja tā nav atzīmēta, vienums nekad neparādīsies failu pārvaldnieka konteksta "
+"Ja tā nav atzīmēta, vienums nekad neparādīsies datņu pārvaldnieka konteksta "
 "izvēlnēs vai rīkjoslā."
 
 #: src/cact/caja-actions-config-tool.ui:3379
@@ -3769,13 +3769,12 @@ msgid ""
 "Enter here the keyboard touch combination you suggest as a shortcut to your action.\n"
 "Note: this is not yet implemented in Caja-Actions."
 msgstr ""
-"Šeit ievadiet taustiņu kombināciju, ko iesakāt kā darbības "
-"īsinājumtaustiņu.\n"
+"Šeit ievadiet taustiņu kombināciju, ko iesakāt kā darbības saīsni.\n"
 "Piezīme: Caja-Actions tas vēl nav realizēts."
 
 #: src/cact/caja-actions-config-tool.ui:3402
 msgid "Suggested _shortcut :"
-msgstr "Ieteicamais _īsinājumtaustiņš:"
+msgstr "Ieteicamā _saīsne:"
 
 #: src/cact/caja-actions-config-tool.ui:3480
 msgid "Read-only item"
@@ -3836,7 +3835,7 @@ msgstr "Rādīt informāciju par Caja-Actions"
 
 #: src/test/test-reader.c:48
 msgid "The URI of the file to be imported"
-msgstr "Importējamā faila URI"
+msgstr "Importējamās datnes URI"
 
 #: src/test/test-reader.c:48 src/utils/caja-actions-run.c:62
 msgid "<URI>"
@@ -3850,7 +3849,7 @@ msgstr "Izvadīt versijas numuru"
 
 #: src/test/test-reader.c:104
 msgid "Import a file."
-msgstr "Importēt failu."
+msgstr "Importēt datni."
 
 #: src/test/test-reader.c:118
 msgid ""
@@ -3923,7 +3922,7 @@ msgstr "Veida opcijas"
 
 #: src/utils/na-set-conf.c:52
 msgid "Set a key=value pair in a key file."
-msgstr "Iestatīt pāri atslēga=vērtība atslēgu failā."
+msgstr "Iestatīt pāri atslēga=vērtība atslēgu datnē."
 
 #: src/utils/na-set-conf.c:63
 msgid "The group to be updated"
@@ -3994,7 +3993,7 @@ msgstr "Izvadīt jaunā vienuma saturu standarta izvadā (noklusējums)"
 
 #: src/utils/caja-actions-new.c:149
 msgid "Create the new item as a .desktop file"
-msgstr "Izveidot jauno vienumu kā .desktop failu"
+msgstr "Izveidot jauno vienumu kā .desktop datni"
 
 #: src/utils/caja-actions-new.c:160
 #, c-format
@@ -4025,7 +4024,7 @@ msgid ""
 "Or you may choose to directly write the action into your Caja-Actions configuration."
 msgstr ""
 "Izveidotā darbība pēc noklusējuma tiek rakstīta standarta izvadā.\n"
-"To var arī ierakstīt izvades mapē failā, ko vēlāk var importēt CACT.\n"
+"To var arī ierakstīt izvades mapē datnē, ko vēlāk var importēt CACT.\n"
 "Vai arī varat izvēlēties ierakstīt darbību tieši savā Caja-Actions "
 "konfigurācijā."
 
@@ -4081,7 +4080,7 @@ msgstr "Palaižamās darbības iekšējais identifikators"
 msgid ""
 "A target, file or folder, for the action. More than one options may be "
 "specified"
-msgstr "Darbības mērķis — fails vai mape. Var norādīt vairākas opcijas"
+msgstr "Darbības mērķis — datne vai mape. Var norādīt vairākas opcijas"
 
 #: src/utils/caja-actions-run.c:125
 msgid "Error: action id is mandatory.\n"
