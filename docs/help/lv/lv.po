@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "POT-Creation-Date: 2022-10-29 15:29+0200\n"
-"PO-Revision-Date: 2026-11-26 13:18+0000\n"
+"PO-Revision-Date: 2026-11-30 08:57+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/mate-"
 "desktop/help-documentation/caja-actions-help/lv/>\n"
@@ -215,11 +215,11 @@ msgstr ""
 "attēliem) ar vispārīgām zīmēšanas programmām, vai (zīmējumiem) ar kādu plaši "
 "pieejamu zīmējumu redaktoru un kas ir piemērota ievadei teksta formatētājos "
 "vai automātiskai pārveidošanai dažādos formātos, kas piemēroti ievadei "
-"teksta formatētājos. Kopija citādi Caurspīdīgā faila formātā, kura marķējums "
-"vai marķējuma trūkums ir veidots tā, lai kavētu vai atturētu lasītājus no "
-"tās turpmākas mainīšanas, nav Caurspīdīga. Attēla formāts nav Caurspīdīgs, "
-"ja to izmanto jebkuram ievērojamam teksta apjomam. Kopiju, kas nav „"
-"Caurspīdīga”, sauc par „Necaurspīdīgu”."
+"teksta formatētājos. Kopija citādi Caurspīdīgās datnes formātā, kura "
+"marķējums vai marķējuma trūkums ir veidots tā, lai kavētu vai atturētu "
+"lasītājus no tās turpmākas mainīšanas, nav Caurspīdīga. Attēla formāts nav "
+"Caurspīdīgs, ja to izmanto jebkuram ievērojamam teksta apjomam. Kopiju, kas "
+"nav „Caurspīdīga”, sauc par „Necaurspīdīgu”."
 
 #. (itstool) path: appendix/simpara
 #: C/appendix-gnu-fdl-1.3.xml:98
@@ -1175,7 +1175,7 @@ msgid ""
 "exported and shared with other desktop environments."
 msgstr ""
 "<_:productname-1/> ir <_:productname-2/> paplašinājums, kura galvenais "
-"uzdevums ir ļaut lietotājam pievienot failu pārvaldnieka konteksta izvēlnēm "
+"uzdevums ir ļaut lietotājam pievienot datņu pārvaldnieka konteksta izvēlnēm "
 "jebkādas darbības. Šīs darbības var sakārtot izvēlnēs un apakšizvēlnēs, "
 "eksportēt un koplietot ar citām darbvirsmas vidēm."
 
@@ -1334,7 +1334,7 @@ msgstr ""
 #. (itstool) path: formalpara/title
 #: C/cact-bugs.xml:29
 msgid "Suggested shortcut"
-msgstr "Ieteiktais īsinājumtaustiņš"
+msgstr "Ieteicamā saīsne"
 
 #. (itstool) path: formalpara/para
 #: C/cact-bugs.xml:30
@@ -1343,9 +1343,9 @@ msgid ""
 "specification, cannot be configured in <_:application-1/>, and is not "
 "honored by <_:productname-2/> plugin."
 msgstr ""
-"Kopš versijas 3.0 ieteikto īsinājumtaustiņu, kas aprakstīts DES-EMA "
-"specifikācijā, nevar iestatīt <_:application-1/>, un <_:productname-2/> "
-"spraudnis to neievēro."
+"Kopš versijas 3.0 ieteikto saīsni, kas aprakstīts DES-EMA specifikācijā, "
+"nevar iestatīt <_:application-1/>, un <_:productname-2/> spraudnis to "
+"neievēro."
 
 #. (itstool) path: formalpara/title
 #: C/cact-bugs.xml:37
@@ -1367,7 +1367,7 @@ msgid ""
 "One has to note that, for now, <_:productname-1/> file manager does not "
 "allow its plugins to define separators in the context menu."
 msgstr ""
-"Jāņem vērā, ka pagaidām <_:productname-1/> failu pārvaldnieks neļauj saviem "
+"Jāņem vērā, ka pagaidām <_:productname-1/> datņu pārvaldnieks neļauj saviem "
 "spraudņiem definēt atdalītājus konteksta izvēlnē."
 
 #. (itstool) path: sect2/title
@@ -1382,7 +1382,7 @@ msgid ""
 "manager context menus or in its toolbar depends on the conditions you will "
 "have defined for it."
 msgstr ""
-"Vai jūsu darbība galu galā tiks rādīta <_:productname-1/> failu pārvaldnieka "
+"Vai jūsu darbība galu galā tiks rādīta <_:productname-1/> datņu pārvaldnieka "
 "konteksta izvēlnēs vai tā rīkjoslā, ir atkarīgs no jūsu definētajiem "
 "nosacījumiem."
 
@@ -1392,7 +1392,7 @@ msgid ""
 "Conditions may be put against the location the file manager currently points"
 " to, or against the currently selected items in this location."
 msgstr ""
-"Nosacījumus var noteikt atrašanās vietai, uz kuru pašlaik norāda failu "
+"Nosacījumus var noteikt atrašanās vietai, uz kuru pašlaik norāda datņu "
 "pārvaldnieks, vai šajā vietā pašlaik atlasītajiem vienumiem."
 
 #. (itstool) path: sect2/para
@@ -1403,7 +1403,7 @@ msgid ""
 " against the new location and selection: all defined conditions must be "
 "satisfied in order your action be actually displayed."
 msgstr ""
-"Katru reizi, kad failu pārvaldniekā mainās atlase vai atrašanās vieta, "
+"Katru reizi, kad datņu pārvaldniekā mainās atlase vai atrašanās vieta, "
 "<_:productname-1/> pārbauda visas jūsu darbības, salīdzinot definētos "
 "nosacījumus ar jauno atrašanās vietu un atlasi: lai jūsu darbība faktiski "
 "tiktu parādīta, visiem definētajiem nosacījumiem jābūt izpildītiem."
@@ -1423,7 +1423,7 @@ msgid ""
 "simultaneously decide that none of the selected item(s) can have some other "
 "sort of basename."
 msgstr ""
-"Varat noteikt, ka darbība tiek rādīta atkarībā no failu pārvaldniekā pašlaik "
+"Varat noteikt, ka darbība tiek rādīta atkarībā no datņu pārvaldniekā pašlaik "
 "atlasīto vienumu bāzes nosaukumiem: varat noteikt, ka katra atlasītā vienuma "
 "bāzes nosaukumam jāatbilst noteiktam veidam, un vienlaikus — ka nevienam "
 "atlasītajam vienumam nedrīkst būt kāda cita veida bāzes nosaukums."
@@ -1613,7 +1613,7 @@ msgid ""
 "that <_:filename-1/> filename is considered distinct from <_:filename-2/> "
 "one."
 msgstr ""
-"Ja tā ir atzīmēta, visi filtri ir reģistrjutīgi, tas ir, faila nosaukums "
+"Ja tā ir atzīmēta, visi filtri ir reģistrjutīgi, tas ir, datnes nosaukums "
 "<_:filename-1/> tiek uzskatīts par atšķirīgu no <_:filename-2/>."
 
 #. (itstool) path: listitem/para
@@ -1628,7 +1628,7 @@ msgid ""
 "that <_:filename-1/> and <_:filename-2/> filenames are considered the same "
 "name."
 msgstr ""
-"Ja tā nav atzīmēta, filtri ir reģistrnejutīgi, tas ir, failu nosaukumi "
+"Ja tā nav atzīmēta, filtri ir reģistrnejutīgi, tas ir, datņu nosaukumi "
 "<_:filename-1/> un <_:filename-2/> tiek uzskatīti par vienādiem."
 
 #. (itstool) path: para/productname
@@ -1694,7 +1694,7 @@ msgid ""
 "simultaneously decide that none of the selected item(s) can have some other "
 "sort of mimetype."
 msgstr ""
-"Varat noteikt, ka darbība tiek rādīta atkarībā no failu pārvaldniekā pašlaik "
+"Varat noteikt, ka darbība tiek rādīta atkarībā no datņu pārvaldniekā pašlaik "
 "atlasīto vienumu MIME tipiem: varat noteikt, ka katra atlasītā vienuma MIME "
 "tipam jāatbilst noteiktam veidam, un vienlaikus — ka nevienam atlasītajam "
 "vienumam nedrīkst būt kāda cita veida MIME tips."
@@ -1869,7 +1869,7 @@ msgstr "all/allfiles"
 #. (itstool) path: listitem/para
 #: C/cact-conditions.xml:318
 msgid "Matches all regular files."
-msgstr "Atbilst visiem parastajiem failiem."
+msgstr "Atbilst visām parastajām datnēm."
 
 #. (itstool) path: term/literal
 #: C/cact-conditions.xml:326
@@ -1896,7 +1896,7 @@ msgid ""
 "another; and you may simultaneously decide that none of the selected item(s)"
 " can be located in some other hierarchy."
 msgstr ""
-"Varat noteikt, ka darbība tiek rādīta atkarībā no mapes, kurā atrodas failu "
+"Varat noteikt, ka darbība tiek rādīta atkarībā no mapes, kurā atrodas datņu "
 "pārvaldniekā pašlaik atlasītie vienumi: varat noteikt, ka katram atlasītajam "
 "vienumam jāatrodas vienā vai otrā hierarhijā, un vienlaikus — ka neviens "
 "atlasītais vienums nedrīkst atrasties kādā citā hierarhijā."
@@ -1992,7 +1992,7 @@ msgstr "Pārlūkot"
 #: C/cact-conditions.xml:423
 msgid "Or click on <_:guibutton-1/> to select a folder on the file system."
 msgstr ""
-"Vai noklikšķiniet uz <_:guibutton-1/>, lai failu sistēmā izvēlētos mapi."
+"Vai noklikšķiniet uz <_:guibutton-1/>, lai datņu sistēmā izvēlētos mapi."
 
 #. (itstool) path: sect3/para
 #: C/cact-conditions.xml:444
@@ -2021,7 +2021,7 @@ msgid ""
 "then all selected items always match this condition."
 msgstr ""
 "Pēc noklusējuma uz mapi balstītais nosacījums ir tikai viens nosacījums « "
-"<_:literal-1/> ». Tā kā <_:literal-2/> vienmēr ir Unix tipa failu sistēmas "
+"<_:literal-1/> ». Tā kā <_:literal-2/> vienmēr ir Unix tipa datņu sistēmas "
 "virsotne, visi atlasītie vienumi vienmēr atbilst šim nosacījumam."
 
 #. (itstool) path: note/para
@@ -2047,7 +2047,7 @@ msgid ""
 "simultaneously decide that none of the selected item(s) may have some other "
 "scheme."
 msgstr ""
-"Varat noteikt, ka darbība tiek rādīta atkarībā no failu pārvaldniekā pašlaik "
+"Varat noteikt, ka darbība tiek rādīta atkarībā no datņu pārvaldniekā pašlaik "
 "atlasīto vienumu URI shēmām: varat noteikt, ka katram atlasītajam vienumam "
 "jābūt noteiktai shēmai, un vienlaikus — ka nevienam atlasītajam vienumam "
 "nedrīkst būt kāda cita shēma."
@@ -2218,7 +2218,7 @@ msgstr "Nosacījumi, kas balstīti uz spējām"
 #: C/cact-conditions.xml:600
 msgid "Capabilities are some properties that a file may exhibit to the user."
 msgstr ""
-"Spējas ir noteiktas īpašības, kas failam var būt attiecībā pret lietotāju."
+"Spējas ir noteiktas īpašības, kas datnei var būt attiecībā pret lietotāju."
 
 #. (itstool) path: para/literal
 #: C/cact-conditions.xml:606
@@ -2400,7 +2400,7 @@ msgid ""
 " the file manager has some precise count, or some precise relation with a "
 "given count."
 msgstr ""
-"Varat noteikt, ka darbība tiek rādīta tikai tad, ja pašreizējā atlasē failu "
+"Varat noteikt, ka darbība tiek rādīta tikai tad, ja pašreizējā atlasē datņu "
 "pārvaldniekā ir tieši noteikts vienumu skaits vai noteikta attiecība ar "
 "norādīto skaitu."
 
@@ -2420,7 +2420,7 @@ msgid ""
 "If your action consists in displaying the differences between two files, you"
 " may define here « <_:literal-1/> »."
 msgstr ""
-"Ja darbība parāda divu failu atšķirības, šeit varat definēt « <_:literal-1/> "
+"Ja darbība parāda divu datņu atšķirības, šeit varat definēt « <_:literal-1/> "
 "»."
 
 #. (itstool) path: para/guilabel
@@ -2563,7 +2563,7 @@ msgid ""
 "selected in the file manager."
 msgstr ""
 "Atlases skaita noklusējums ir « <_:literal-1/> » — tas nozīmē, ka darbību "
-"var rādīt, tiklīdz failu pārvaldniekā ir atlasīts vismaz viens vienums."
+"var rādīt, tiklīdz datņu pārvaldniekā ir atlasīts vismaz viens vienums."
 
 #. (itstool) path: sect3/title
 #. (itstool) path: figure/title
@@ -2665,7 +2665,7 @@ msgstr ""
 #. (itstool) path: sect3/title
 #: C/cact-conditions.xml:916
 msgid "Executable found condition"
-msgstr "Izpildāmā faila esamības nosacījums"
+msgstr "Izpildāmās datnes esamības nosacījums"
 
 #. (itstool) path: sect3/para
 #: C/cact-conditions.xml:917
@@ -2676,8 +2676,8 @@ msgid ""
 "must be present on the file system, and executable."
 msgstr ""
 "Varat noteikt, ka darbība tiek rādīta tikai tad, ja sistēmā ir instalēta "
-"kāda priekšnosacījuma pakotne. To pārbauda, norādot, ka failu sistēmā jābūt "
-"konkrētam izpildāmam failam, ko pakotne noteikti vai vismaz, domājams, "
+"kāda priekšnosacījuma pakotne. To pārbauda, norādot, ka datņu sistēmā jābūt "
+"konkrētai izpildāmai datnei, ko pakotne noteikti vai vismaz, domājams, "
 "nodrošina."
 
 #. (itstool) path: para/guilabel
@@ -2692,7 +2692,8 @@ msgstr "Izpildes vide"
 #: C/cact-conditions.xml:929
 msgid ""
 "The executable found condition is defined in the <_:guilabel-1/> frame."
-msgstr "Izpildāmā faila esamības nosacījums tiek definēts rāmī <_:guilabel-1/>."
+msgstr ""
+"Izpildāmās datnes esamības nosacījums tiek definēts rāmī <_:guilabel-1/>."
 
 #. (itstool) path: figure/title
 #: C/cact-conditions.xml:935
@@ -2702,7 +2703,7 @@ msgstr "Izpildes vides rāmis"
 #. (itstool) path: para/guilabel
 #: C/cact-conditions.xml:951
 msgid "Appears if the file is executable"
-msgstr "Parādās, ja fails ir izpildāms"
+msgstr "Parādās, ja datne ir izpildāma"
 
 #. (itstool) path: sect3/para
 #: C/cact-conditions.xml:949
@@ -2710,9 +2711,9 @@ msgid ""
 "To define the relevant file, enter its full filename in the <_:guilabel-1/> "
 "entry box, or click on <_:guibutton-2/> to select a file on the file system."
 msgstr ""
-"Lai norādītu attiecīgo failu, ievadiet tā pilno nosaukumu ievades lodziņā "
-"<_:guilabel-1/> vai noklikšķiniet uz <_:guibutton-2/>, lai failu sistēmā "
-"izvēlētos failu."
+"Lai norādītu attiecīgo datni, ievadiet tā pilno nosaukumu ievades lodziņā "
+"<_:guilabel-1/> vai noklikšķiniet uz <_:guibutton-2/>, lai datņu sistēmā "
+"izvēlētos datni."
 
 #. (itstool) path: sect3/para
 #: C/cact-conditions.xml:956 C/cact-conditions.xml:987
@@ -2728,7 +2729,7 @@ msgid ""
 "will be dynamically substituted at runtime with values which will depend on "
 "currently selected item(s)."
 msgstr ""
-"Meklējamā faila nosaukumā var iekļaut parametrus. Izpildes laikā tie tiek "
+"Meklējamās datnes nosaukumā var iekļaut parametrus. Izpildes laikā tie tiek "
 "dinamiski aizstāti ar vērtībām, kas atkarīgas no pašlaik atlasītajiem "
 "vienumiem."
 
@@ -2827,7 +2828,7 @@ msgid ""
 " parameters will be dynamically substituted at runtime with values which "
 "will depend on currently selected item(s)."
 msgstr ""
-"Izpildāmā faila nosaukumā vai tā opcijās var iekļaut parametrus. Izpildes "
+"Izpildāmās datnes nosaukumā vai tā opcijās var iekļaut parametrus. Izpildes "
 "laikā tie tiek dinamiski aizstāti ar vērtībām, kas atkarīgas no pašlaik "
 "atlasītajiem vienumiem."
 
@@ -2843,12 +2844,12 @@ msgid ""
 "currently running."
 msgstr ""
 "Varat noteikt, ka darbība tiek rādīta tikai tad, ja pašlaik darbojas "
-"noteikts binārais fails."
+"noteikta binārā datne."
 
 #. (itstool) path: para/guilabel
 #: C/cact-conditions.xml:1056
 msgid "Appears if the binary is running"
-msgstr "Parādās, ja darbojas binārais fails"
+msgstr "Parādās, ja darbojas binārā datne"
 
 #. (itstool) path: sect3/para
 #: C/cact-conditions.xml:1054
@@ -2856,8 +2857,8 @@ msgid ""
 "To define the binary, enter its name in the <_:guilabel-1/> entry box, or "
 "click on <_:guibutton-2/> to select a file on the file system."
 msgstr ""
-"Lai norādītu bināro failu, ievadiet tā nosaukumu ievades lodziņā <_:guilabel-"
-"1/> vai noklikšķiniet uz <_:guibutton-2/>, lai failu sistēmā izvēlētos failu."
+"Lai norādītu bināro datni, ievadiet tā nosaukumu ievades lodziņā <_:guilabel-"
+"1/> vai noklikšķiniet uz <_:guibutton-2/>, lai datņu sistēmā izvēlētos datni."
 
 #. (itstool) path: note/para
 #: C/cact-conditions.xml:1062
@@ -2865,7 +2866,7 @@ msgid ""
 "Even if you enter here the full filename of a binary, only its basename will"
 " be searched for in the processes list at runtime."
 msgstr ""
-"Pat ja šeit ievadāt binārā faila pilnu nosaukumu, izpildes laikā procesu "
+"Pat ja šeit ievadāt binārās datnes pilnu nosaukumu, izpildes laikā procesu "
 "sarakstā tiek meklēts tikai tā bāzes nosaukums."
 
 #. (itstool) path: sect2/title
@@ -3061,7 +3062,7 @@ msgid ""
 "<_:productname-2/> plugin."
 msgstr ""
 "Vārds « <_:guilabel-1/> » var būt maldinošs, jo tas attiecas tikai uz "
-"atlasīto vienumu sarakstu, ko failu pārvaldnieks iekšēji nodod "
+"atlasīto vienumu sarakstu, ko datņu pārvaldnieks iekšēji nodod "
 "<_:productname-2/> spraudnim."
 
 #. (itstool) path: para/emphasis
@@ -3078,7 +3079,7 @@ msgid ""
 "undefined and rather unpredictable."
 msgstr ""
 "It īpaši tam nav <_:emphasis-1/> ar vizuālo atlasi, ko, iespējams, veicāt "
-"failu pārvaldnieka logā. Patiesībā tas, kurš ir « <_:guilabel-2/> » "
+"datņu pārvaldnieka logā. Patiesībā tas, kurš ir « <_:guilabel-2/> » "
 "atlasītais vienums vairāku vienumu atlasē, ir pilnīgi nenoteikts un diezgan "
 "neparedzams."
 
@@ -3095,7 +3096,7 @@ msgstr "Darbību var izpildīt noteiktā darba mapē."
 #. (itstool) path: para/guilabel
 #: C/cact-execution.xml:78
 msgid "Working directory"
-msgstr "Darba mapa"
+msgstr "Darba mape"
 
 #. (itstool) path: sect3/para
 #: C/cact-execution.xml:74
@@ -3105,7 +3106,7 @@ msgid ""
 "filesystem."
 msgstr ""
 "To var norādīt cilnes <_:guilabel-1/> ievades lodziņā <_:guilabel-2/> vai, "
-"noklikšķinot uz <_:guibutton-3/>, izvēlēties mapi failu sistēmā."
+"noklikšķinot uz <_:guibutton-3/>, izvēlēties mapi datņu sistēmā."
 
 #. (itstool) path: figure/title
 #: C/cact-execution.xml:84
@@ -3155,7 +3156,7 @@ msgid ""
 "your action be displayed in file manager menus, <_:productname-1/> allows "
 "you to configure how exactly your command will be executed."
 msgstr ""
-"Papildus nosacījumiem, kuriem jāizpildās, lai darbība tiktu rādīta failu "
+"Papildus nosacījumiem, kuriem jāizpildās, lai darbība tiktu rādīta datņu "
 "pārvaldnieka izvēlnēs, <_:productname-1/> ļauj iestatīt, kā tieši komanda "
 "tiek izpildīta."
 
@@ -3205,7 +3206,7 @@ msgstr "Komandas izpildes režīmu var izvēlēties no šīm vērtībām:"
 #: C/cact-execution.xml:158 C/cact-execution.xml:207 C/cact-execution.xml:229
 #: C/cact-execution.xml:242
 msgid "Normal"
-msgstr "Parasts"
+msgstr "Parasta"
 
 #. (itstool) path: listitem/para
 #: C/cact-execution.xml:162
@@ -3216,7 +3217,7 @@ msgstr "Palaiž komandu kā parastu grafiskā lietotāja saskarnes lietotni."
 #. (itstool) path: para/literal
 #: C/cact-execution.xml:168 C/cact-execution.xml:189
 msgid "Terminal"
-msgstr "Terminālī"
+msgstr "Terminālis"
 
 #. (itstool) path: listitem/para
 #: C/cact-execution.xml:172
@@ -3236,7 +3237,7 @@ msgid ""
 "Makes use of a special feature of the file manager which may allow a "
 "terminal to be ran in it."
 msgstr ""
-"Izmanto failu pārvaldnieka īpašu iespēju, kas var ļaut termināli palaist "
+"Izmanto datņu pārvaldnieka īpašu iespēju, kas var ļaut termināli palaist "
 "tajā."
 
 #. (itstool) path: listitem/para
@@ -3599,7 +3600,7 @@ msgstr "%f"
 #. (itstool) path: row/entry
 #: C/cact-execution.xml:399
 msgid "(first) filename"
-msgstr "(pirmais) faila nosaukums"
+msgstr "(pirmais) datnes nosaukums"
 
 #. (itstool) path: entry/literal
 #: C/cact-execution.xml:405
@@ -3609,7 +3610,7 @@ msgstr "%F"
 #. (itstool) path: row/entry
 #: C/cact-execution.xml:406
 msgid "space-separated list of selected filenames"
-msgstr "ar atstarpēm atdalīts atlasīto failu nosaukumu saraksts"
+msgstr "ar atstarpēm atdalīts atlasīto datņu nosaukumu saraksts"
 
 #. (itstool) path: entry/literal
 #: C/cact-execution.xml:412
@@ -3801,7 +3802,7 @@ msgid ""
 "<_:filename-4/>."
 msgstr ""
 "Pieņemsim, ka pašreizējā mape ir <_:filename-1/> un pašreizējā atlasē ir "
-"trīs faili: <_:filename-2/>, <_:filename-3/> un <_:filename-4/>."
+"trīs datnes: <_:filename-2/>, <_:filename-3/> un <_:filename-4/>."
 
 #. (itstool) path: title/command
 #: C/cact-execution.xml:529
@@ -3975,7 +3976,7 @@ msgstr ""
 #: C/cact-starting.xml:435 C/cact-starting.xml:644 C/cact-where.xml:68
 #: C/cact-where.xml:97
 msgid "File"
-msgstr "Fails"
+msgstr "Datne"
 
 #. (itstool) path: menuchoice/guimenuitem
 #: C/cact-menus.xml:7
@@ -4215,7 +4216,7 @@ msgid ""
 "file manager currently points to."
 msgstr ""
 "Tā ir iestatīta, lai atvērtu vēlamo termināli vietā, uz kuru pašlaik norāda "
-"failu pārvaldnieks."
+"datņu pārvaldnieks."
 
 #. (itstool) path: example/para
 #: C/cact-profiles.xml:18
@@ -4225,8 +4226,8 @@ msgid ""
 "current file manager location, your terminal will open in the parent of the "
 "targeted directory."
 msgstr ""
-"Bet ko darīt, ja vēlaties failu pārvaldniekā atlasīt mapi un atvērt "
-"termināli tieši tajā? Ja balstāties uz pašreizējo failu pārvaldnieka "
+"Bet ko darīt, ja vēlaties datņu pārvaldniekā atlasīt mapi un atvērt "
+"termināli tieši tajā? Ja balstāties uz pašreizējo datņu pārvaldnieka "
 "atrašanās vietu, terminālis tiek atvērts mērķa mapes vecākmapē."
 
 #. (itstool) path: example/para
@@ -4247,7 +4248,7 @@ msgid ""
 " profile."
 msgstr ""
 "Izpildes laikā <_:productname-1/> pēc kārtas pārbauda katru darbības "
-"profilu. Ja pirmais profils paredzēts failam, bet atlasīta ir mape, "
+"profilu. Ja pirmais profils paredzēts datnei, bet atlasīta ir mape, "
 "<_:productname-2/> vienkārši mēģina izmantot otro profilu."
 
 #. (itstool) path: menuchoice/guimenuitem
@@ -4309,7 +4310,7 @@ msgid ""
 "menu."
 msgstr ""
 "Ja izpildes laikā neviens profils nav derīgs, arī pati darbība tiek "
-"uzskatīta par nederīgu un netiek rādīta failu pārvaldnieka konteksta izvēlnē."
+"uzskatīta par nederīgu un netiek rādīta datņu pārvaldnieka konteksta izvēlnē."
 
 #. (itstool) path: sect3/para
 #: C/cact-profiles.xml:64
@@ -4431,7 +4432,7 @@ msgid ""
 "the same order that they are listed in the <_:guilabel-1/>, on the left pane"
 " of the main <_:application-2/> window."
 msgstr ""
-"Darbības un izvēlnes failu pārvaldnieka konteksta izvēlnēs tiek rādītas tādā "
+"Darbības un izvēlnes datņu pārvaldnieka konteksta izvēlnēs tiek rādītas tādā "
 "pašā secībā, kādā tās uzskaitītas sarakstā <_:guilabel-1/> galvenā "
 "<_:application-2/> loga kreisajā rūtī."
 
@@ -4661,7 +4662,7 @@ msgstr ""
 #. (itstool) path: listitem/para
 #: C/cact-starting.xml:84
 msgid "Shortcuts are available for some commands:"
-msgstr "Dažām komandām ir īsinājumtaustiņi:"
+msgstr "Dažām komandām ir saīsnes:"
 
 #. (itstool) path: keycombo/keycap
 #: C/cact-starting.xml:92 C/cact-starting.xml:435
@@ -5082,7 +5083,7 @@ msgid ""
 "It merely consists of choosing how your action will be displayed in the file"
 " manager context menu."
 msgstr ""
-"Te vienkārši jāizvēlas, kā darbība tiks rādīta failu pārvaldnieka konteksta "
+"Te vienkārši jāizvēlas, kā darbība tiks rādīta datņu pārvaldnieka konteksta "
 "izvēlnē."
 
 #. (itstool) path: para/userinput
@@ -5108,7 +5109,7 @@ msgid ""
 "it to be displayed in the file manager context menu."
 msgstr ""
 "Ievades laukā <_:guilabel-1/> ir darbības etiķete, kādu vēlaties redzēt "
-"failu pārvaldnieka konteksta izvēlnē."
+"datņu pārvaldnieka konteksta izvēlnē."
 
 #. (itstool) path: listitem/para
 #: C/cact-starting.xml:495
@@ -5120,7 +5121,7 @@ msgid ""
 msgstr ""
 "Etiķete ir obligāta darbības īpašība. Ja tā ir tukša, <_:productname-1/> "
 "uzskata darbību par nederīgu: tā tiek rādīta sarakstā <_:guilabel-2/> "
-"sarkanā krāsā un nekad netiek rādīta failu pārvaldnieka konteksta izvēlnēs."
+"sarkanā krāsā un nekad netiek rādīta datņu pārvaldnieka konteksta izvēlnēs."
 
 #. (itstool) path: para/userinput
 #: C/cact-starting.xml:506
@@ -5159,7 +5160,7 @@ msgid ""
 "The <_:guilabel-1/> selection defines the icon which will be associated with"
 " your action in file manager context menus and in the toolbar."
 msgstr ""
-"Izvēle <_:guilabel-1/> nosaka ikonu, kas būs redzama pie darbības failu "
+"Izvēle <_:guilabel-1/> nosaka ikonu, kas būs redzama pie darbības datņu "
 "pārvaldnieka konteksta izvēlnēs un rīkjoslā."
 
 #. (itstool) path: listitem/para
@@ -5176,7 +5177,7 @@ msgstr ""
 #. (itstool) path: listitem/para
 #: C/cact-starting.xml:541
 msgid "Click on <_:guibutton-1/> to search for an image in the filesystem."
-msgstr "Noklikšķiniet uz <_:guibutton-1/>, lai failu sistēmā meklētu attēlu."
+msgstr "Noklikšķiniet uz <_:guibutton-1/>, lai datņu sistēmā meklētu attēlu."
 
 #. (itstool) path: formalpara/title
 #: C/cact-starting.xml:550
@@ -5189,7 +5190,7 @@ msgid ""
 "When you will select your action in the file manager context menu, this "
 "command will be executed, with arguments of your choice."
 msgstr ""
-"Kad failu pārvaldnieka konteksta izvēlnē izvēlēsieties darbību, šī komanda "
+"Kad datņu pārvaldnieka konteksta izvēlnē izvēlēsieties darbību, šī komanda "
 "tiks izpildīta ar izvēlētajiem argumentiem."
 
 #. (itstool) path: sect2/para
@@ -5228,7 +5229,7 @@ msgid ""
 "The <_:guilabel-1/> entry box defines the command which will be executed "
 "when you will select your action in the file manager context menu."
 msgstr ""
-"Ievades laukā <_:guilabel-1/> norāda komandu, kas tiks izpildīta, kad failu "
+"Ievades laukā <_:guilabel-1/> norāda komandu, kas tiks izpildīta, kad datņu "
 "pārvaldnieka konteksta izvēlnē izvēlēsieties darbību."
 
 #. (itstool) path: listitem/para
@@ -5246,8 +5247,8 @@ msgstr "Ievadiet to ievades laukā <_:guilabel-1/>."
 msgid ""
 "Click on <_:guibutton-1/> to select the executable file on the filesystem."
 msgstr ""
-"Noklikšķiniet uz <_:guibutton-1/>, lai failu sistēmā izvēlētos izpildāmo "
-"failu."
+"Noklikšķiniet uz <_:guibutton-1/>, lai datņu sistēmā izvēlētos izpildāmo "
+"datni."
 
 #. (itstool) path: para/envar
 #: C/cact-starting.xml:612
@@ -5294,7 +5295,7 @@ msgid ""
 msgstr ""
 "Ja gan <_:guilabel-1/>, gan <_:guilabel-2/> ir tukši, darbība tiek uzskatīta "
 "par nederīgu: tā tiek rādīta sarakstā <_:guilabel-3/> sarkanā krāsā un nekad "
-"netiek rādīta failu pārvaldnieka konteksta izvēlnēs."
+"netiek rādīta datņu pārvaldnieka konteksta izvēlnēs."
 
 #. (itstool) path: formalpara/title
 #: C/cact-starting.xml:643
@@ -5372,7 +5373,7 @@ msgid ""
 " depending on what you will request here, and if some item is currently "
 "selected (or not)."
 msgstr ""
-"<_:productname-1/> failu pārvaldnieks var rādīt darbību dažādās vietās "
+"<_:productname-1/> datņu pārvaldnieks var rādīt darbību dažādās vietās "
 "atkarībā no šeit norādītā un no tā, vai pašlaik kāds vienums ir (vai nav) "
 "atlasīts."
 
@@ -5411,9 +5412,9 @@ msgid ""
 " in the <_:productname-3/> file manager."
 msgstr ""
 "Ja ir atzīmēts <_:guilabel-1/>, darbība var tikt rādīta <_:productname-2/> "
-"konteksta izvēlnē, tiklīdz failu pārvaldniekā ir atlasīts vismaz viens "
+"konteksta izvēlnē, tiklīdz datņu pārvaldniekā ir atlasīts vismaz viens "
 "vienums. Tādējādi darbība attiecas uz pašlaik atlasīto(-ajiem) vienumu(-iem)"
-". Lai darbība patiešām tiktu rādīta, katram <_:productname-3/> failu "
+". Lai darbība patiešām tiktu rādīta, katram <_:productname-3/> datņu "
 "pārvaldniekā pašlaik atlasītajam vienumam jāatbilst visiem darbībā "
 "definētajiem nosacījumiem."
 
@@ -5454,9 +5455,9 @@ msgid ""
 "displayed in the <_:productname-3/> file manager."
 msgstr ""
 "Ja ir atzīmēta izvēles rūtiņa <_:guilabel-1/>, darbība var tikt rādīta "
-"<_:productname-2/> konteksta izvēlnē, kad failu pārvaldniekā nekas nav "
+"<_:productname-2/> konteksta izvēlnē, kad datņu pārvaldniekā nekas nav "
 "atlasīts. Tādējādi darbība attiecas uz pašlaik redzamo atrašanās vietu. Lai "
-"darbība patiešām tiktu rādīta, <_:productname-3/> failu pārvaldniekā pašlaik "
+"darbība patiešām tiktu rādīta, <_:productname-3/> datņu pārvaldniekā pašlaik "
 "redzamajai atrašanās vietai jāatbilst visiem darbībā definētajiem "
 "nosacījumiem."
 
@@ -5498,7 +5499,7 @@ msgid ""
 "currently selected (or not). In order to be displayed, all the conditions "
 "defined in your candidate action must so be met by the current location."
 msgstr ""
-"Rīkjoslā redzamās darbības attiecas tikai uz failu pārvaldniekā pašlaik "
+"Rīkjoslā redzamās darbības attiecas tikai uz datņu pārvaldniekā pašlaik "
 "redzamo atrašanās vietu, nevis uz vienumiem, kas (varbūt) ir atlasīti. Lai "
 "darbība tiktu rādīta, pašreizējai atrašanās vietai jāatbilst visiem darbībā "
 "definētajiem nosacījumiem."
@@ -5664,7 +5665,7 @@ msgid ""
 msgstr ""
 "<productname>Caja-Actions</productname> ir <productname>Caja</productname> "
 "paplašinājums, kura galvenā funkcija ir ļaut lietotājam pievienot patvaļīgas "
-"darbības failu pārvaldnieka konteksta izvēlnēm. Šīs darbības var organizēt "
+"darbības datņu pārvaldnieka konteksta izvēlnēm. Šīs darbības var organizēt "
 "izvēlnēs un apakšizvēlnēs, eksportēt un koplietot ar citām darbvirsmas vidēm."
 
 #. (itstool) path: sect1/para
@@ -5719,7 +5720,7 @@ msgid ""
 " the currently selected files."
 msgstr ""
 "<productname>Caja</productname> spraudnis, kas reāllaikā eksportē uz D-Bus "
-"pašlaik atlasītos failus."
+"pašlaik atlasītās datnes."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:111
@@ -5734,8 +5735,8 @@ msgid ""
 "currently selected in the file manager."
 msgstr ""
 "Saistībā ar D-Bus saskarni šī programma ļauj lietotājam izpildīt jebkuru "
-"darbību no īsinājumtaustiņa, piemērojot šo darbību pašlaik failu "
-"pārvaldniekā atlasītajiem vienumiem."
+"darbību no saīsnes, piemērojot šo darbību pašlaik datņu pārvaldniekā "
+"atlasītajiem vienumiem."
 
 #. (itstool) path: listitem/para
 #: C/index.docbook:121
@@ -5842,7 +5843,7 @@ msgstr ""
 "dokumentācijas licences (GFDL) 1.3. vai jebkuras vēlākas versijas "
 "noteikumiem, kā tās publicējis Brīvās programmatūras fonds, bez nemainīgajām "
 "sadaļām, bez priekšējā vāka tekstiem un bez aizmugurējā vāka tekstiem. GFDL "
-"kopiju var atrast šajā <_:ulink-1/> vai failā COPYING-DOCS, kas tiek "
+"kopiju var atrast šajā <_:ulink-1/> vai datnē COPYING-DOCS, kas tiek "
 "izplatīts kopā ar šo rokasgrāmatu."
 
 #. (itstool) path: legalnotice/para
